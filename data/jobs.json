@@ -1,8 +1,38 @@
 {
-  "count": 6456,
-  "fetchedAt": "2026-12-04T05:36:31.918962+00:00",
-  "generatedAt": "2026-12-04T05:36:31.918962+00:00",
+  "count": 6377,
+  "fetchedAt": "2026-12-04T14:04:48.219879+00:00",
+  "generatedAt": "2026-12-04T14:04:48.219879+00:00",
   "jobs": [
+    {
+      "age": "0d",
+      "applyUrl": "https://synopsys.avature.net/careers/JobDetail/19805?utm_source=Simplify&ref=Simplify",
+      "category": "Software Engineering",
+      "company": "Synopsys",
+      "companyTier": "Tier 4",
+      "degreeLevel": "unknown",
+      "id": "bd12be476d6d",
+      "jobType": "internship",
+      "location": "Horsham, UK",
+      "salary": "",
+      "source": "Simplify Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+      "title": "Software Engineering Intern - Year in Industry"
+    },
+    {
+      "age": "0d",
+      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229?utm_source=Simplify&ref=Simplify",
+      "category": "Software Engineering",
+      "company": "Veolia",
+      "companyTier": "Unlisted",
+      "degreeLevel": "unknown",
+      "id": "262b64fe95c4",
+      "jobType": "internship",
+      "location": "Boulder, CO",
+      "salary": "",
+      "source": "Simplify Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+      "title": "Manufacturing Software Engineer Intern"
+    },
     {
       "age": "0d",
       "applyUrl": "https://www.tesla.com/careers/search/job/291830?utm_source=Simplify&ref=Simplify",
@@ -137,6 +167,21 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Software Engineer Intern - Connected Systems"
+    },
+    {
+      "age": "1d",
+      "applyUrl": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080?utm_source=Simplify&ref=Simplify",
+      "category": "AI/ML",
+      "company": "Proofpoint",
+      "companyTier": "Unlisted",
+      "degreeLevel": "unknown",
+      "id": "cbf3f79bf6aa",
+      "jobType": "internship",
+      "location": "Sunnyvale, CA",
+      "salary": "",
+      "source": "Simplify Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+      "title": "AI GTM Engineer Intern - Marketing Intelligence"
     },
     {
       "age": "1d",
@@ -484,7 +529,7 @@
       "title": "AI & Agentic Platform Intern"
     },
     {
-      "age": "2d",
+      "age": "3d",
       "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557078228?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "\ud83d\udd25 Microsoft",
@@ -499,7 +544,7 @@
       "title": "UX Engineer Intern"
     },
     {
-      "age": "2d",
+      "age": "3d",
       "applyUrl": "https://boards.greenhouse.io/robinhood/jobs/8417735?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "\ud83d\udd25 Robinhood",
@@ -635,21 +680,6 @@
     },
     {
       "age": "3d",
-      "applyUrl": "https://leidos.wd5.myworkdayjobs.com/External/job/Huntsville-AL/Aviation-Software-Engineer-Intern_R-00197802-1?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "Leidos",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "c7bf66060b8d",
-      "jobType": "internship",
-      "location": "Huntsville, AL",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Aviation Software Engineer Intern"
-    },
-    {
-      "age": "3d",
       "applyUrl": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Operational-Efficiency-Engineer_J-00358669?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "ASML",
@@ -755,6 +785,21 @@
     },
     {
       "age": "4d",
+      "applyUrl": "https://ucar.wd5.myworkdayjobs.com/UCAR_Careers/job/Boulder-CO/XMLNAME-2027-EOL-Summer-Undergraduate-Program-for-Engineering-Research--SUPER--Internship---Benchmark--Application-Programming-Interface--API--for-weather-radar-products_REQ-2026-256-2?utm_source=Simplify&ref=Simplify",
+      "category": "\ud83d\udcbb Software Engineering Internship Roles",
+      "company": "University Corporation for Atmospheric Research",
+      "companyTier": "Unlisted",
+      "degreeLevel": "bachelors",
+      "id": "a0dbdb33c776",
+      "jobType": "internship",
+      "location": "Boulder, CO",
+      "salary": "",
+      "source": "Simplify Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+      "title": "EOL Summer Undergraduate Program for Engineering Research Intern - Multiple Teams"
+    },
+    {
+      "age": "4d",
       "applyUrl": "https://jobs.ashbyhq.com/standinsurance/3b895f53-9bb3-4b0f-a6da-6745a7736f58/application?embed=true&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Stand Insurance",
@@ -838,36 +883,6 @@
       "id": "90e2cab2a85b",
       "jobType": "internship",
       "location": "SF",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "4d",
-      "applyUrl": "https://cibc.wd3.myworkdayjobs.com/campus/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "CIBC",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "5195020029ed",
-      "jobType": "internship",
-      "location": "Chicago, IL",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "4d",
-      "applyUrl": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-UIUC-City-Scholar_2620135-1?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "CIBC",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "4f076a886c9d",
-      "jobType": "internship",
-      "location": "Chicago, IL",
       "salary": "",
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
@@ -1310,21 +1325,6 @@
     },
     {
       "age": "10d",
-      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IN-FT-WAYNE-150A--1010-Production-Rd--BLDG-150A/Software-Engineering-Intern--Summer-2027-_01890983?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "RTX",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "a468450148bb",
-      "jobType": "internship",
-      "location": "Fort Wayne, IN",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "10d",
       "applyUrl": "https://jobs.ashbyhq.com/illumio/a211377c-7db7-4c62-97ba-8176c5a61293/application?embed=true&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "Illumio",
@@ -1759,7 +1759,7 @@
       "title": "Software Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "CAS",
@@ -1774,7 +1774,7 @@
       "title": "Technology Intern - Databases"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=2225e962-d694-4585-a937-82c9c01b6337&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "CAS",
@@ -1789,7 +1789,7 @@
       "title": "Cheminformatics Scientist Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f9b67716-a1c1-489e-8c95-ed52ab2ca846&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "CAS",
@@ -1804,7 +1804,7 @@
       "title": "Technology Intern - Software Engineering"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "iA",
@@ -1819,7 +1819,7 @@
       "title": "Software Development Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119718?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Honeywell Aerospace",
@@ -1834,7 +1834,7 @@
       "title": "Software Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119821?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Honeywell Aerospace",
@@ -1849,7 +1849,7 @@
       "title": "Software Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Melaleuca",
@@ -2135,81 +2135,6 @@
     },
     {
       "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "6983fd96720e",
-      "jobType": "internship",
-      "location": "Quincy, MABurlington, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Agentic AI Engineer Intern"
-    },
-    {
-      "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801269-1?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "1030ea85be72",
-      "jobType": "internship",
-      "location": "Boston, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801282?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "a7874327140f",
-      "jobType": "internship",
-      "location": "Quincy, MABurlington, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Agentic AI Engineering Intern"
-    },
-    {
-      "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/AI-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801273?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "1da03cc50d82",
-      "jobType": "internship",
-      "location": "Cambridge, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "AI Engineer Intern"
-    },
-    {
-      "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801272?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "96136779e589",
-      "jobType": "internship",
-      "location": "Boston, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "16d",
       "applyUrl": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/Software-Engineering-Intern_R26_000688?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Sallie Mae",
@@ -2278,51 +2203,6 @@
       "id": "131b5853d752",
       "jobType": "internship",
       "location": "Tulsa, OK",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "17d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "0f93a50fa400",
-      "jobType": "internship",
-      "location": "Quincy, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern - Integration Services"
-    },
-    {
-      "age": "17d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801238?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "de3d4398c85e",
-      "jobType": "internship",
-      "location": "Quincy, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
-    },
-    {
-      "age": "17d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Software-Engineering-Intern---Full-time-Internship--Jan---June-2027-_R-801241?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "6ceffc5cb6c7",
-      "jobType": "internship",
-      "location": "Quincy, MA",
       "salary": "",
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
@@ -2435,21 +2315,6 @@
     },
     {
       "age": "17d",
-      "applyUrl": "https://lifeattiktok.com/search/7708750900450134325?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "518a039983cb",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Client Security & Data Foundation Machine Learning Engineer Intern \ud83c\udf93"
-    },
-    {
-      "age": "17d",
       "applyUrl": "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8394060?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "ICONIQ Capital",
@@ -2555,21 +2420,6 @@
     },
     {
       "age": "18d",
-      "applyUrl": "https://jobs.ashbyhq.com/instil/b1be07e8-60de-432c-82ff-6ffb220ce563/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "Instil Software Ltd",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "d5c4079a2941",
-      "jobType": "internship",
-      "location": "Belfast, UK",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Placement Intern"
-    },
-    {
-      "age": "18d",
       "applyUrl": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Tapeout-Engineering-Business-Products---Engineering-Intern--Summer-2027-_JR-2604926?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "GlobalFoundries",
@@ -2644,21 +2494,6 @@
       "title": "Data & AI Platform Intern \ud83c\udf93"
     },
     {
-      "age": "21d",
-      "applyUrl": "https://lifeattiktok.com/search/7704696088079010053?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "c390103306de",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern - TikTok Search \ud83c\udf93"
-    },
-    {
       "age": "22d",
       "applyUrl": "https://jobs.ashbyhq.com/vital-lyfe/5b5e7e6d-d59e-410b-9a7f-619717c3c942/application?embed=true&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
@@ -2719,7 +2554,7 @@
       "title": "Software Engineer Intern"
     },
     {
-      "age": "22d",
+      "age": "23d",
       "applyUrl": "https://careers.marzetticompany.com/jobs/8128?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "The Marzetti Company",
@@ -3095,21 +2930,6 @@
     },
     {
       "age": "27d",
-      "applyUrl": "https://lifeattiktok.com/search/7705012688944810245?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "072ac326d1e5",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern \ud83c\udf93"
-    },
-    {
-      "age": "27d",
       "applyUrl": "https://jobs.ashbyhq.com/category-labs/248a6400-c18e-4627-9c8c-1b1054869075/application?embed=true&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "Category Labs",
@@ -3319,7 +3139,7 @@
       "title": "Software Engineer Intern"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-blackhawknetwork.icims.com/jobs/26866/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcbb Software Engineering Internship Roles",
       "company": "Blackhawk Network Holdings",
@@ -3632,21 +3452,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Math Libraries Intern"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83d\udcbb Software Engineering Internship Roles",
-      "company": "Merck",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "b25c652328aa",
-      "jobType": "internship",
-      "location": "Cambridge, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Future Talent Program Co-op - Patient Data Learning \ud83c\udf93"
     },
     {
       "age": "1mo",
@@ -4082,21 +3887,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Graduate Engineer Intern - Software Development"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Boulder/XMLNAME-2027-Software-Engineering-Intern---Boulder-CO_R10257798?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "Northrop Grumman",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "a80c968091ad",
-      "jobType": "internship",
-      "location": "Boulder, CO",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
     },
     {
       "age": "1mo",
@@ -5929,22 +5719,7 @@
       "title": "Product Management Intern"
     },
     {
-      "age": "3d",
-      "applyUrl": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 Adobe",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "539e3fac8b9e",
-      "jobType": "internship",
-      "location": "SFSan Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth"
-    },
-    {
-      "age": "3d",
+      "age": "4d",
       "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164273439?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "Robert Bosch Venture Capital",
@@ -6229,7 +6004,7 @@
       "title": "Product Management Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=f0600bf5-5242-4565-9d1a-021544b8fca1&utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "CAS",
@@ -6244,7 +6019,7 @@
       "title": "Product Management in AI for Chemistry Fellow"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=446d0048-3a4f-48d6-afd7-7cc59e589336&utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "CAS",
@@ -6319,7 +6094,7 @@
       "title": "Product Management and Development Intern"
     },
     {
-      "age": "15d",
+      "age": "16d",
       "applyUrl": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "Fanatics",
@@ -6454,7 +6229,7 @@
       "title": "Technical Product Management Intern - ADX"
     },
     {
-      "age": "18d",
+      "age": "19d",
       "applyUrl": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507819009?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "Fanatics",
@@ -6469,7 +6244,7 @@
       "title": "Product Management Intern"
     },
     {
-      "age": "18d",
+      "age": "19d",
       "applyUrl": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507757009?utm_source=Simplify&ref=Simplify",
       "category": "Quant",
       "company": "Fanatics",
@@ -6725,36 +6500,6 @@
     },
     {
       "age": "27d",
-      "applyUrl": "https://lifeattiktok.com/search/7704784971953916213?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "f56d5f9c7eaa",
-      "jobType": "internship",
-      "location": "LA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Product Operations Intern"
-    },
-    {
-      "age": "27d",
-      "applyUrl": "https://lifeattiktok.com/search/7696000178264361269?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "3b21a5d3fcce",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "GEO Content Product Manager Intern"
-    },
-    {
-      "age": "27d",
       "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159658?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "Honeywell",
@@ -6769,7 +6514,7 @@
       "title": "Product Management Intern - MBA \ud83c\udf93"
     },
     {
-      "age": "27d",
+      "age": "28d",
       "applyUrl": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2441495?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "Cummins",
@@ -6782,21 +6527,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Product Manager Intern"
-    },
-    {
-      "age": "27d",
-      "applyUrl": "https://lifeattiktok.com/search/7696000179569854725?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "1480d881a0cc",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "POI Content Product Manager Intern"
     },
     {
       "age": "28d",
@@ -6932,21 +6662,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "E-Commerce Intern - E-Commerce \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7701069870360627509?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "d07975e43b77",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Global Product Solutions and Operations Intern - Global Monetization Product and Technology \ud83c\udf93"
     },
     {
       "age": "1mo",
@@ -7250,36 +6965,6 @@
     },
     {
       "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7693732178706974981?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "34e4e78b3bc2",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Creative Product Manager Intern - Multiple Teams \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7693727532178229509?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "e002549e7109",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Creative Product Operations Intern - Multiple Teams \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
       "applyUrl": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20279379?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "Vertiv",
@@ -7339,21 +7024,6 @@
       "title": "Product Planning Intern"
     },
     {
-      "age": "1mo",
-      "applyUrl": "https://careers.mohawkind.com/mohawk/job/Calhoun-Product-Management-Intern-Summer-2027-Geor-30701/1436568500/?ats=successfactors&utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "Mohawk",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "4ad81ccdb7f6",
-      "jobType": "internship",
-      "location": "Calhoun, GA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Product Management Intern"
-    },
-    {
       "age": "0d",
       "applyUrl": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
@@ -7367,6 +7037,21 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Machine Learning Engineer Intern \ud83c\udf93"
+    },
+    {
+      "age": "0d",
+      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Tempo-Maidenhead-Berkshire-United-Kingdom/Summer-Intern---AI-ML_R-113002?utm_source=Simplify&ref=Simplify",
+      "category": "AI/ML",
+      "company": "Johnson & Johnson",
+      "companyTier": "Tier 2",
+      "degreeLevel": "unknown",
+      "id": "3fb309828f4e",
+      "jobType": "internship",
+      "location": "Maidenhead, UK",
+      "salary": "",
+      "source": "Simplify Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+      "title": "AI/ML Intern"
     },
     {
       "age": "0d",
@@ -7459,7 +7144,7 @@
       "title": "Applied Scientific AI and Machine Learning Intern"
     },
     {
-      "age": "0d",
+      "age": "1d",
       "applyUrl": "https://jobs.smartrecruiters.com/SOCOTECUKIreland/744000165009689?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "SOCOTEC UK & Ireland",
@@ -7547,6 +7232,21 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Data Science Intern"
+    },
+    {
+      "age": "1d",
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/PhD-Research-Intern--User-Simulation-and-Advanced-Synthetic-Data-Generation---Summer-2027_JR2030933?utm_source=Simplify&ref=Simplify",
+      "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
+      "company": "\ud83d\udd25 NVIDIA",
+      "companyTier": "Tier 1",
+      "degreeLevel": "masters",
+      "id": "1518a3cbc83b",
+      "jobType": "internship",
+      "location": "CanadaSanta Clara, CAUnited States",
+      "salary": "",
+      "source": "Simplify Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
+      "title": "PhD Research Intern - User Simulation and Advanced Synthetic Data Generation \ud83c\udf93"
     },
     {
       "age": "1d",
@@ -8329,7 +8029,7 @@
       "title": "Applied AI and Analytics Intern"
     },
     {
-      "age": "2d",
+      "age": "3d",
       "applyUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Bandwidth",
@@ -8855,21 +8555,6 @@
     },
     {
       "age": "4d",
-      "applyUrl": "https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Transformation-Center/Summer-Data-Analyst-Intern_R190445?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
-      "company": "Intermountain Healthcare",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "d654f6ddaad4",
-      "jobType": "internship",
-      "location": "Murray, UT",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Summer Data Analyst Intern \ud83c\udf93"
-    },
-    {
-      "age": "4d",
       "applyUrl": "https://conning.wd503.myworkdayjobs.com/conningcareers/job/Hartford-CT/Investment-Data-Analyst-Intern--Summer-2027-_JR1136?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Conning",
@@ -9002,21 +8687,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Agile Center of Excellence Co-op Intern - 4 Months"
-    },
-    {
-      "age": "8d",
-      "applyUrl": "https://lifeattiktok.com/search/7712192759532357893?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "masters",
-      "id": "5c158918c20e",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - PhD \ud83c\udf93"
     },
     {
       "age": "8d",
@@ -9287,21 +8957,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "PhD Intern - AI Research \ud83c\udf93"
-    },
-    {
-      "age": "10d",
-      "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806784?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "JP Morgan Chase",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "f88a1ccce92c",
-      "jobType": "internship",
-      "location": "London, UK",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Intern - Time Series and Reinforcement Learning \ud83c\udf93"
     },
     {
       "age": "10d",
@@ -9649,7 +9304,7 @@
       "title": "AI/ML Intern - Vehicle Infotainment - Summer 2027"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=edd053a0-276c-4c40-895a-a28c09759e93&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "CAS",
@@ -9664,7 +9319,7 @@
       "title": "Chemist Intern - Content Operations"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://workforcenow.adp.com/job?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936413732_1&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "iA",
@@ -9679,7 +9334,7 @@
       "title": "Software Data Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119899?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "Honeywell Aerospace",
@@ -9694,7 +9349,7 @@
       "title": "AI Software Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119880?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "Honeywell Aerospace",
@@ -9709,7 +9364,7 @@
       "title": "AI Software Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120471?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "Honeywell Aerospace",
@@ -9724,7 +9379,7 @@
       "title": "Information Systems Data Science Intern - IT"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120238?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "Honeywell Aerospace",
@@ -10099,7 +9754,7 @@
       "title": "Data Solutions Intern"
     },
     {
-      "age": "15d",
+      "age": "16d",
       "applyUrl": "https://careers.medpace.com/jobs/13130?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Medpace",
@@ -10114,7 +9769,7 @@
       "title": "Feasibility Informatics Industrial Placement Intern"
     },
     {
-      "age": "15d",
+      "age": "16d",
       "applyUrl": "https://careers.medpace.com/jobs/13079?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Medpace",
@@ -10127,36 +9782,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Informatics Intern"
-    },
-    {
-      "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "a211dfb36181",
-      "jobType": "internship",
-      "location": "Boston, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Data Engineering & Product Intern"
-    },
-    {
-      "age": "16d",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "State Street",
-      "companyTier": "Tier 4",
-      "degreeLevel": "unknown",
-      "id": "d309411335a0",
-      "jobType": "internship",
-      "location": "Quincy, MA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Data Engineering & Product Intern"
     },
     {
       "age": "16d",
@@ -10354,7 +9979,7 @@
       "title": "PhD Data Visualization Intern \ud83c\udf93"
     },
     {
-      "age": "16d",
+      "age": "17d",
       "applyUrl": "https://rcoc.bamboohr.com/careers/314/?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Road Commission for Oakland County",
@@ -10429,7 +10054,7 @@
       "title": "Consumer & Community Banking Intern \ud83c\udf93"
     },
     {
-      "age": "17d",
+      "age": "18d",
       "applyUrl": "https://job-boards.greenhouse.io/octaura/jobs/4662934007?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Octaura",
@@ -10517,21 +10142,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Workplace Strategy & Planning Analytics Intern"
-    },
-    {
-      "age": "18d",
-      "applyUrl": "https://labcorp.wd1.myworkdayjobs.com/external/job/Durham-NC/Intern---People-Analytics_2640527?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
-      "company": "LabCorp",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "55e5cdbac993",
-      "jobType": "internship",
-      "location": "Durham, NC",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "People Analytics Intern"
     },
     {
       "age": "18d",
@@ -10639,7 +10249,7 @@
       "title": "Applied Science Intern - PhD \ud83c\udf93"
     },
     {
-      "age": "18d",
+      "age": "19d",
       "applyUrl": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4505998009?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Fanatics",
@@ -10712,21 +10322,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Product Analyst Intern"
-    },
-    {
-      "age": "21d",
-      "applyUrl": "https://lifeattiktok.com/search/7698822572474583301?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "cf25a4086b73",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern"
     },
     {
       "age": "21d",
@@ -11104,21 +10699,6 @@
       "title": "Data Engineer Intern"
     },
     {
-      "age": "23d",
-      "applyUrl": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27855?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "DP World",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "33d38b4f7bbb",
-      "jobType": "internship",
-      "location": "Charlotte, NC",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "AI & Analytics Intern - Talent Management"
-    },
-    {
       "age": "24d",
       "applyUrl": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507010?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
@@ -11419,7 +10999,7 @@
       "title": "Network Planning & Data Analytics Intern \ud83c\udf93"
     },
     {
-      "age": "26d",
+      "age": "27d",
       "applyUrl": "https://www.tesla.com/careers/search/job/289241?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "\ud83d\udd25 Tesla",
@@ -11462,21 +11042,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Safety Reporting & Benchmarking Intern \ud83c\udf93"
-    },
-    {
-      "age": "27d",
-      "applyUrl": "https://lifeattiktok.com/search/7704912455690504453?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "144070eb9dab",
-      "jobType": "internship",
-      "location": "LA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Data Operations Intern"
     },
     {
       "age": "27d",
@@ -11675,21 +11240,6 @@
     },
     {
       "age": "28d",
-      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097-1?utm_source=Simplify&ref=Simplify",
-      "category": "Quant",
-      "company": "Bank of Montreal",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "a5d5ecfd34e4",
-      "jobType": "internship",
-      "location": "Toronto, ON, Canada",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Quantitative Analyst Co-op Intern \ud83c\udf93"
-    },
-    {
-      "age": "28d",
       "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "JP Morgan Chase",
@@ -11734,7 +11284,7 @@
       "title": "AI Governance & Automation Intern"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://campus-libertymutual.icims.com/jobs/122764/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Liberty Mutual",
@@ -11749,7 +11299,7 @@
       "title": "Analyst Development Intern"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-novelis.icims.com/jobs/53836/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Novelis",
@@ -11764,7 +11314,7 @@
       "title": "Automotive Engineering Co-op"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-peraton.icims.com/jobs/170120/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Peraton",
@@ -11779,7 +11329,7 @@
       "title": "Cyber Research Intern"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-peraton.icims.com/jobs/171546/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Peraton",
@@ -11822,21 +11372,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Automated Driving Advanced Development Intern - Machine Learning Research \ud83c\udf93"
-    },
-    {
-      "age": "29d",
-      "applyUrl": "https://lifeattiktok.com/search/7703777085291415813?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "08caa236bf71",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Research Scientist Intern - Monetization Technology - Ads Core \ud83c\udf93"
     },
     {
       "age": "29d",
@@ -12155,21 +11690,6 @@
     },
     {
       "age": "30d",
-      "applyUrl": "https://lifeattiktok.com/search/7703899923206867205?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "6a0742b16d03",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern \ud83c\udf93"
-    },
-    {
-      "age": "30d",
       "applyUrl": "https://job-boards.greenhouse.io/jomboymedia/jobs/4478036009?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Jomboy Media",
@@ -12199,7 +11719,7 @@
       "title": "HFA Intern"
     },
     {
-      "age": "30d",
+      "age": "1mo",
       "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000159363644?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Robert Bosch Venture Capital",
@@ -12662,21 +12182,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Purchasing Transformation Intern"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://jobs.lever.co/tri/33c33641-756d-4cd1-8238-0100af2224b8/apply?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
-      "company": "Toyota Research Institute",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "dade13bce0b2",
-      "jobType": "internship",
-      "location": "Los Altos, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Human Interactive Driving Research Intern - Perception for Driving at the Limits \ud83c\udf93"
     },
     {
       "age": "1mo",
@@ -14180,21 +13685,6 @@
     },
     {
       "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7673636206961641781?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "67790a1cac72",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern - Recommendation Performance Efficiency"
-    },
-    {
-      "age": "1mo",
       "applyUrl": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Penn-State-University-Park/R-D-Engineer-Intern_REQ_0000082444-1?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning Internship Roles",
       "company": "Pennsylvania State University",
@@ -14450,96 +13940,6 @@
     },
     {
       "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694360101507762485?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "0760a061495d",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation/Search Alliance"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694362230074673461?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "d6f45758ad8a",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Video"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694360097210861829?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "2784d98ea1ad",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Live"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7679220954338494773?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "1d56ffcdb2a0",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce Knowledge Graph"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694362229701069109?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "8954a748c330",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce Recommendation Mall"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694366551807265029?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "3a0e7091e53b",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce Governance"
-    },
-    {
-      "age": "1mo",
       "applyUrl": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506918?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "onsemi",
@@ -14567,21 +13967,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Data Scientist Intern \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694357619162532149?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "60129f4a4c4b",
-      "jobType": "internship",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - E-Commerce User Growth"
     },
     {
       "age": "1mo",
@@ -15167,51 +14552,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Robotics Software Intern Co-op"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7687630614472149301?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "d89fd4b9513a",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern - Monetization Technology - Ads Core Global"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694045967754889477?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "54ecbb056c6b",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694045969156426037?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "12a536bc875e",
-      "jobType": "internship",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Machine Learning Engineer Intern \ud83c\udf93"
     },
     {
       "age": "1mo",
@@ -15829,21 +15169,6 @@
       "title": "Markets Analyst Intern - Quantitative Analysis"
     },
     {
-      "age": "10d",
-      "applyUrl": "https://career-schwab.icims.com/jobs/126255/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
-      "category": "\ud83d\udcc8 Quantitative Finance Internship Roles",
-      "company": "Charles Schwab",
-      "companyTier": "Tier 3",
-      "degreeLevel": "unknown",
-      "id": "17ea8060c867",
-      "jobType": "internship",
-      "location": "Lone Tree, CO",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Treasury Modeling Intern"
-    },
-    {
       "age": "13d",
       "applyUrl": "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=053a469a-5814-43e3-aff9-af40031df83d&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcc8 Quantitative Finance Internship Roles",
@@ -15904,7 +15229,7 @@
       "title": "PhD Summer Intern \ud83c\udf93"
     },
     {
-      "age": "16d",
+      "age": "17d",
       "applyUrl": "https://alloptions.bamboohr.com/careers/85/?utm_source=Simplify&ref=Simplify",
       "category": "Quant",
       "company": "All Options",
@@ -15934,7 +15259,7 @@
       "title": "Strategy Research Intern \ud83c\udf93"
     },
     {
-      "age": "19d",
+      "age": "20d",
       "applyUrl": "https://jobs.lever.co/syntax/75c16db8-4cfd-4d7c-98b0-c9153e2034fe/apply?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udcc8 Quantitative Finance Internship Roles",
       "company": "Syntax",
@@ -15947,21 +15272,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Index Analyst Intern"
-    },
-    {
-      "age": "28d",
-      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Quantitative-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031097?utm_source=Simplify&ref=Simplify",
-      "category": "Quant",
-      "company": "Bank of Montreal",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "2f1a5abd093e",
-      "jobType": "internship",
-      "location": "Toronto, ON, Canada",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Quantitative Analyst Co-op Intern \ud83c\udf93"
     },
     {
       "age": "29d",
@@ -16489,7 +15799,7 @@
       "title": "ADAS Software Engineer Intern"
     },
     {
-      "age": "0d",
+      "age": "1d",
       "applyUrl": "https://synopsys.avature.net/careers/JobDetail/19923?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Synopsys",
@@ -16745,21 +16055,6 @@
     },
     {
       "age": "2d",
-      "applyUrl": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---Test-Engineering_R26634-1?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
-      "company": "Sierra Space",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "2f26289c7e14",
-      "jobType": "internship",
-      "location": "Durham, NCLouisville, CO",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Intern Test Engineering - Test Engineering"
-    },
-    {
-      "age": "2d",
       "applyUrl": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef/application?embed=true&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Shield AI",
@@ -16937,21 +16232,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Electrical Validation Engineering Intern"
-    },
-    {
-      "age": "4d",
-      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CA-EL-SEGUNDO-R01--2000-E-Imperial-Hwy--BLDG-R01/Software-Engineering-Intern--Summer-2027-_01890927?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "RTX",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "dcfa90c454a4",
-      "jobType": "internship",
-      "location": "El Segundo, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Software Engineer Intern"
     },
     {
       "age": "4d",
@@ -17179,7 +16459,7 @@
       "title": "Software Design Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120770?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Honeywell Aerospace",
@@ -17194,7 +16474,7 @@
       "title": "Embedded Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119888?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Honeywell Aerospace",
@@ -17209,7 +16489,7 @@
       "title": "Semiconductor Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119865?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Honeywell Aerospace",
@@ -17224,7 +16504,7 @@
       "title": "Semiconductor Engineer Intern"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/119843?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Honeywell Aerospace",
@@ -17387,21 +16667,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "Electrical Design Engineer Intern"
-    },
-    {
-      "age": "14d",
-      "applyUrl": "https://boards.greenhouse.io/lightmatter/jobs/5473832008?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
-      "company": "Lightmatter",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "96307a3e59e5",
-      "jobType": "internship",
-      "location": "Mountain View, CA",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Silicon Validation & Test Automation Intern"
     },
     {
       "age": "14d",
@@ -17659,7 +16924,7 @@
       "title": "Embedded Systems Reverse Engineer Intern"
     },
     {
-      "age": "17d",
+      "age": "18d",
       "applyUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726669006?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "SharkNinja",
@@ -17734,7 +16999,7 @@
       "title": "Physical Design Intern \ud83c\udf93"
     },
     {
-      "age": "20d",
+      "age": "21d",
       "applyUrl": "https://www.tesla.com/careers/search/job/289796?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "\ud83d\udd25 Tesla",
@@ -18244,7 +17509,7 @@
       "title": "Sensors Engineer Intern"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-peraton.icims.com/jobs/172055/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "Peraton",
@@ -18319,7 +17584,7 @@
       "title": "Optics-Physics Sensor Engineer Intern"
     },
     {
-      "age": "30d",
+      "age": "1mo",
       "applyUrl": "https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506292?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
       "company": "onsemi",
@@ -18392,21 +17657,6 @@
       "source": "Simplify Internships",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
       "title": "SoC Engineering Intern"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://corningjobs.corning.com/job/Corning-Intern,-Haptic-Metrology-&-Stylus-Tablet-Development-Summer-2027-NY-14831/1446860600/?ats=successfactors&utm_source=Simplify&ref=Simplify",
-      "category": "\ud83d\udd27 Hardware Engineering Internship Roles",
-      "company": "Corning",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "8fc186478942",
-      "jobType": "internship",
-      "location": "Corning, NY",
-      "salary": "",
-      "source": "Simplify Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/Summer2026-Internships/dev/README.md",
-      "title": "Haptic Metrology & Stylus Tablet Development Intern"
     },
     {
       "age": "1mo",
@@ -20134,7 +19384,7 @@
       "title": "Early Career Software Engineer - Developer Experience"
     },
     {
-      "age": "9d",
+      "age": "10d",
       "applyUrl": "https://careers.garmin.com/jobs/19953?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Garmin",
@@ -20149,7 +19399,7 @@
       "title": "Software Engineer 1"
     },
     {
-      "age": "9d",
+      "age": "10d",
       "applyUrl": "https://apply.workable.com/serko-ltd/j/2BD3D4F4DE/apply?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Serko",
@@ -20224,7 +19474,7 @@
       "title": "Junior Software Developer - Print & Packaging"
     },
     {
-      "age": "12d",
+      "age": "13d",
       "applyUrl": "https://gradientmsp.bamboohr.com/careers/72/?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Gradient MSP",
@@ -20359,7 +19609,7 @@
       "title": "Software Engineer 1"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Honeywell Aerospace",
@@ -20374,7 +19624,7 @@
       "title": "Software Engineering New Grad"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127431?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Honeywell Aerospace",
@@ -20704,7 +19954,7 @@
       "title": "Entry Level Software Engineer"
     },
     {
-      "age": "21d",
+      "age": "22d",
       "applyUrl": "https://careers.jhuapl.edu/jobs/60029?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Johns Hopkins Applied Physics Laboratory",
@@ -20719,7 +19969,7 @@
       "title": "Mission Modeling, Simulation & Software Engineer New Grad"
     },
     {
-      "age": "21d",
+      "age": "22d",
       "applyUrl": "https://apply.workable.com/bask-health-1/j/95FB1074E4/apply?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Bask Health",
@@ -21049,7 +20299,7 @@
       "title": "Software Engineer New Grad - Consumer Experience"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-peraton.icims.com/jobs/164003/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Peraton",
@@ -21064,7 +20314,7 @@
       "title": "Cloud Software Engineer 1"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://everwatch-everwatchsolutions.icims.com/jobs/3573/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Everwatch",
@@ -22202,21 +21452,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Software Engineer New Grad"
-    },
-    {
-      "age": "2mo",
-      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-105--400-Collins-Rd-NE--BLDG-105/Software-Engineer-I--Onsite-_01879214?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "RTX",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "c169e4b0ce0f",
-      "jobType": "full-time",
-      "location": "Cedar Rapids, IA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Engineer 1"
     },
     {
       "age": "2mo",
@@ -23435,21 +22670,6 @@
     },
     {
       "age": "3mo",
-      "applyUrl": "https://lifeattiktok.com/search/7672976491146004741?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "9668b014025c",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Backend Software Engineer New Grad - Creator Strategy"
-    },
-    {
-      "age": "3mo",
       "applyUrl": "https://jobs.smartrecruiters.com/9to9SoftwareSolutionsLLC/743999677188473?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "9to9 Software Solutions",
@@ -23539,7 +22759,7 @@
       "title": "Deployed Software Engineer New Grad"
     },
     {
-      "age": "3mo",
+      "age": "4mo",
       "applyUrl": "https://jobs.bytedance.com/en/position/7669789046777940229/detail?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "\ud83d\udd25 ByteDance",
@@ -23582,36 +22802,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Entry Level & Senior Software Engineer - Core AI Software - Machine Learning Engineering"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668569995571726597?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "f81d2bba9e51",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Frontend Software Engineer New Grad - Ads Interface"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668879883938203957?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "4082e82975f4",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Engineer New Grad - Ads Infrastructure"
     },
     {
       "age": "4mo",
@@ -23732,126 +22922,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Entry Level .NET Software Developer"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7663028952600807733?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "0ceb4fdf75f6",
-      "jobType": "full-time",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Backend Software Engineer New Grad - Feed Safety"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7665994926887291189?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "6c392963f88d",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Backend Software Engineer New Grad - Trust & Safety"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7663036952090347829?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "e913cf5dadf0",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Backend Software Engineer New Grad - Emerging Products & AI Safety"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7664533229944178949?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "ca8b4c507325",
-      "jobType": "full-time",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Backend Software Engineer New Grad - Trust & Safety"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668592494649690421?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "9be7a871211b",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Engineer New Grad - Business Integrity"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668701834807101749?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "d580ee0cf4e6",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Engineer/Mobile Engineer New Grad - Ads Core Demonstration"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668717356843977013?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "cf80b3d6b520",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Engineer New Grad - Ads Measurement Signal Technology"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668724383120804149?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "2bb923d81e9b",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Engineer New Grad - Ads Signal & Measurement"
     },
     {
       "age": "4mo",
@@ -24214,7 +23284,7 @@
       "title": "Junior Software Engineer"
     },
     {
-      "age": "4mo",
+      "age": "5mo",
       "applyUrl": "https://jobs.ashbyhq.com/cerebras/99c289fa-8fc6-49f7-b7e8-78ac4e9d99ac/application?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Cerebras",
@@ -24559,7 +23629,7 @@
       "title": "Early Career Software Engineer - Applied AI"
     },
     {
-      "age": "10d",
+      "age": "11d",
       "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810495?utm_source=Simplify&ref=Simplify",
       "category": "Product",
       "company": "JP Morgan Chase",
@@ -24662,21 +23732,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Campus Switching Product Manager New Grad"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7702517151362976053?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "21a80c7cae54",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Product Solutions and Operations New Grad - Global Monetization Product and Technology"
     },
     {
       "age": "1mo",
@@ -24784,21 +23839,6 @@
       "title": "Product Management New Grad - Product"
     },
     {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7667573235673073925?utm_source=Simplify&ref=Simplify",
-      "category": "Product",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "f182e48d6a2f",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Content Product New Grad - TikTok Local Services"
-    },
-    {
       "age": "5mo",
       "applyUrl": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/HBM-Product-Manager--New-College-Grad-_JR102001?utm_source=Simplify&ref=Simplify",
       "category": "Product",
@@ -24812,6 +23852,21 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "HBM Product Manager \u2013 New College Grad \ud83c\udf93"
+    },
+    {
+      "age": "0d",
+      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990017239256?utm_source=Simplify&ref=Simplify",
+      "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
+      "company": "AbbVie",
+      "companyTier": "Tier 3",
+      "degreeLevel": "unknown",
+      "id": "ae67dd2bd8e6",
+      "jobType": "full-time",
+      "location": "Mettawa, IL",
+      "salary": "",
+      "source": "Simplify New Grad",
+      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
+      "title": "Associate Data Engineer 1"
     },
     {
       "age": "1d",
@@ -25024,7 +24079,7 @@
       "title": "Software Engineer New Grad - Computing Platform"
     },
     {
-      "age": "9d",
+      "age": "10d",
       "applyUrl": "https://jobs.lever.co/datalabusa/df8bf76b-2626-4bb2-b4f2-dbefb165228a/apply?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
       "company": "Datalab USA",
@@ -25114,7 +24169,7 @@
       "title": "Graduate Program: Entry Level Analyst"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://omnimed.bamboohr.com/careers/73/?utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
       "company": "Omnimed",
@@ -25204,22 +24259,7 @@
       "title": "Junior Data Governance Analyst"
     },
     {
-      "age": "22d",
-      "applyUrl": "https://amazon.jobs/en/jobs/10598223/software-development-engineer-i-inference-models-optimization-aws-neuron-inference?utm_source=Simplify&ref=Simplify",
-      "category": "Software Engineering",
-      "company": "\ud83d\udd25 Amazon",
-      "companyTier": "Tier 1",
-      "degreeLevel": "unknown",
-      "id": "5742aafa2f2f",
-      "jobType": "full-time",
-      "location": "Cupertino, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Software Development Engineer 1 - Inference models optimization - AWS Neuron Inference"
-    },
-    {
-      "age": "23d",
+      "age": "24d",
       "applyUrl": "https://careers.jhuapl.edu/jobs/59851?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
       "company": "Johns Hopkins Applied Physics Laboratory",
@@ -25264,7 +24304,7 @@
       "title": "Junior AI/ML Engineer"
     },
     {
-      "age": "28d",
+      "age": "29d",
       "applyUrl": "https://careers-vch.icims.com/jobs/170905/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
       "company": "Vancouver Coastal Health",
@@ -25415,21 +24455,6 @@
     },
     {
       "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7670335888371927349?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "c2a292f24f98",
-      "jobType": "full-time",
-      "location": "San Diego, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Engineer New Grad - Realtime Codec Optimizations-Video Codec \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
       "applyUrl": "https://careers.medpace.com/jobs/13058?icims=1&utm_source=Simplify&ref=Simplify",
       "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
       "company": "Medpace",
@@ -25457,21 +24482,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Data Analyst - Junior-Associate"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7695927144126253317?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "52fc29899f6d",
-      "jobType": "full-time",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Scientist New Grad \ud83c\udf93"
     },
     {
       "age": "1mo",
@@ -25520,21 +24530,6 @@
     },
     {
       "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7670685496821713205?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "84258d4cbe8f",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Scientist New Grad - Conversational AI \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
       "applyUrl": "https://jobs.ashbyhq.com/handshake/42aca7f5-2f58-40ef-a6ce-19027d32a12f/application?embed=true&utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "Handshake",
@@ -25562,21 +24557,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Senior Machine Learning Engineer - PhD Early Career \ud83c\udf93"
-    },
-    {
-      "age": "1mo",
-      "applyUrl": "https://lifeattiktok.com/search/7694352871949682997?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "14bcb944cb1b",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - E-Commerce User Growth"
     },
     {
       "age": "1mo",
@@ -26015,171 +24995,6 @@
     },
     {
       "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7663389956951918853?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "31f0a17e1837",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Scientist New Grad - TikTok Recommendation"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7669691374918011141?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "21f80f2e31ec",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Performance Monetization"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7669698543896054069?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "b765b018a000",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Search Ads"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7663389745178757429?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "532be1336cef",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Recommendation"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7665973724622342453?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "ae4d593ebc30",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Scientist New Grad - Trust and Safety \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7663388039600883973?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "71835109fcb1",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Scientist New Grad - Recommendation"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7665989163791403269?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "d99c0d386284",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Scientist New Grad - Trust and Safety \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7663389363824773381?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "858413c39586",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Scientist New Grad - Recommendation \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7665991852209932597?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "1d7d30d92a10",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Trust and Safety"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7665977123255896325?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "5b4968db9576",
-      "jobType": "full-time",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Scientist New Grad - Trust and Safety \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7667767820142643461?utm_source=Simplify&ref=Simplify",
-      "category": "\ud83e\udd16 Data Science, AI & Machine Learning New Grad Roles",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "c60d4b7d0517",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Research Engineer New Grad - Multiple Teams \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
       "applyUrl": "https://jobs.bytedance.com/en/position/7665104241446652213/detail?utm_source=Simplify&ref=Simplify",
       "category": "AI/ML",
       "company": "\ud83d\udd25 ByteDance",
@@ -26252,81 +25067,6 @@
       "source": "Simplify New Grad",
       "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
       "title": "Research Scientist New Grad - Distributed NoSQL Database Systems \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7665793152026740997?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "726f42226a98",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Search Quality \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7667349591747758341?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "4727e7f7c0a6",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Data Search Visual Search"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7667346535273007413?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "e6e3db7fba9d",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad - Data Search - Visual Search \ud83c\udf93"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668376903708281141?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "65532e654075",
-      "jobType": "full-time",
-      "location": "Seattle, WA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Engineer New Grad"
-    },
-    {
-      "age": "4mo",
-      "applyUrl": "https://lifeattiktok.com/search/7668693662561634613?utm_source=Simplify&ref=Simplify",
-      "category": "AI/ML",
-      "company": "\ud83d\udd25 TikTok",
-      "companyTier": "Tier 1.5",
-      "degreeLevel": "unknown",
-      "id": "687df9883e96",
-      "jobType": "full-time",
-      "location": "San Jose, CA",
-      "salary": "",
-      "source": "Simplify New Grad",
-      "sourceUrl": "https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/README.md",
-      "title": "Machine Learning Infrastructure Engineer New Grad - Ads Infra"
     },
     {
       "age": "4mo",
@@ -26989,7 +25729,7 @@
       "title": "Embedded Software Engineer New Grad"
     },
     {
-      "age": "13d",
+      "age": "14d",
       "applyUrl": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/126722?utm_source=Simplify&ref=Simplify",
       "category": "\ud83d\udd27 Hardware Engineering New Grad Roles",
       "company": "Honeywell Aerospace",
@@ -28264,7 +27004,7 @@
       "title": "Design Engineer New Grad - Design Engineer - DRAM Technology and Products"
     },
     {
-      "age": "4mo",
+      "age": "5mo",
       "applyUrl": "https://jobs.ashbyhq.com/cerebras/987d7f64-c957-4c8f-b89d-2f9d64738507/application?utm_source=Simplify&ref=Simplify",
       "category": "Software Engineering",
       "company": "Cerebras",
@@ -40955,6 +39695,21 @@
     },
     {
       "age": "1d",
+      "applyUrl": "https://go.vansh.nyc/1Sb?s=y",
+      "category": "Software Engineering",
+      "company": "Invitation Homes",
+      "companyTier": "Unlisted",
+      "degreeLevel": "unknown",
+      "id": "6089dedf5bdc",
+      "jobType": "internship",
+      "location": "Dallas, TX",
+      "salary": "",
+      "source": "Vansh Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
+      "title": "Software Engineering Intern"
+    },
+    {
+      "age": "1d",
       "applyUrl": "https://go.vansh.nyc/1RV?s=y",
       "category": "Software Engineering",
       "company": "Hyundai Motor Company",
@@ -41012,6 +39767,36 @@
       "source": "Vansh Internships",
       "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
       "title": "Engineer I Intern, VLA Data"
+    },
+    {
+      "age": "1d",
+      "applyUrl": "https://go.vansh.nyc/1S9?s=y",
+      "category": "Quant",
+      "company": "Capula",
+      "companyTier": "Unlisted",
+      "degreeLevel": "unknown",
+      "id": "8f18cb620c2c",
+      "jobType": "internship",
+      "location": "New York, NY",
+      "salary": "",
+      "source": "Vansh Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
+      "title": "Trading and Research Intern"
+    },
+    {
+      "age": "1d",
+      "applyUrl": "https://go.vansh.nyc/1Sa?s=y",
+      "category": "Software Engineering",
+      "company": "Amazon",
+      "companyTier": "Tier 1",
+      "degreeLevel": "unknown",
+      "id": "4adc4a5c79c3",
+      "jobType": "internship",
+      "location": "San Francisco, CA",
+      "salary": "",
+      "source": "Vansh Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
+      "title": "Software Engineering Intern"
     },
     {
       "age": "2d",
@@ -41210,18 +39995,18 @@
     },
     {
       "age": "2d",
-      "applyUrl": "https://go.vansh.nyc/1Pz?s=y",
-      "category": "AI/ML",
-      "company": "Qualitest",
+      "applyUrl": "https://go.vansh.nyc/1Sc?s=y",
+      "category": "Legend",
+      "company": "Relex Solutions",
       "companyTier": "Unlisted",
       "degreeLevel": "unknown",
-      "id": "9098e4f1a3f4",
+      "id": "e2bdc2d5789b",
       "jobType": "internship",
-      "location": "Santa Clara, CA",
+      "location": "Atlanta, GA",
       "salary": "",
       "source": "Vansh Internships",
       "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
-      "title": "AI & Data Center of Excellence Intern"
+      "title": "Technical Analyst Intern"
     },
     {
       "age": "2d",
@@ -47552,21 +46337,6 @@
       "source": "Vansh Internships",
       "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
       "title": "Software Developer Intern \ud83c\uddfa\ud83c\uddf8"
-    },
-    {
-      "age": "15d",
-      "applyUrl": "https://go.vansh.nyc/1G6?s=y",
-      "category": "Legend",
-      "company": "Idaho National Laboratory",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "f562230199fc",
-      "jobType": "internship",
-      "location": "Idaho Falls, ID",
-      "salary": "",
-      "source": "Vansh Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
-      "title": "Spatial Computing Intern"
     },
     {
       "age": "15d",
@@ -55037,21 +53807,6 @@
       "source": "Vansh Internships",
       "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
       "title": "Software Engineering Intern, AIML Platform"
-    },
-    {
-      "age": "31d",
-      "applyUrl": "https://go.vansh.nyc/1hc?s=y",
-      "category": "Legend",
-      "company": "GM Financial",
-      "companyTier": "Unlisted",
-      "degreeLevel": "unknown",
-      "id": "989e34252f15",
-      "jobType": "internship",
-      "location": "Irving, TX",
-      "salary": "",
-      "source": "Vansh Internships",
-      "sourceUrl": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/README.md",
-      "title": "Cloud Engineer Intern"
     },
     {
       "age": "31d",
@@ -73144,6 +71899,21 @@
       "title": "Client Security & Data Foundation Software Engineer - Intern - TikTok BRIC - 2027 Start"
     },
     {
+      "age": "27d",
+      "applyUrl": "https://lifeattiktok.com/search/7705012688944810245",
+      "category": "AI/ML",
+      "company": "TikTok",
+      "companyTier": "Tier 1.5",
+      "degreeLevel": "masters",
+      "id": "072ac326d1e5",
+      "jobType": "internship",
+      "location": "San Jose, CA",
+      "salary": "$60/hr",
+      "source": "SpeedyApply USA Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
+      "title": "Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD"
+    },
+    {
       "age": "28d",
       "applyUrl": "https://boards.greenhouse.io/figma/jobs/6241542004?gh_jid=6241542004",
       "category": "Software Engineering",
@@ -73172,6 +71942,21 @@
       "source": "SpeedyApply USA Internships",
       "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
       "title": "Research Intern - Research in Software Engineering - ML Systems - Agents"
+    },
+    {
+      "age": "28d",
+      "applyUrl": "https://lifeattiktok.com/search/7704696088079010053",
+      "category": "Software Engineering",
+      "company": "TikTok",
+      "companyTier": "Tier 1.5",
+      "degreeLevel": "unknown",
+      "id": "c390103306de",
+      "jobType": "internship",
+      "location": "San Jose, CA",
+      "salary": "$60/hr",
+      "source": "SpeedyApply USA Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
+      "title": "Software Engineer - Intern - TikTok Search - 2027 Start"
     },
     {
       "age": "41d",
@@ -74132,6 +72917,21 @@
       "source": "SpeedyApply USA Internships",
       "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
       "title": "Software Engineer Intern - Recommendation Architecture - Feeds Infrastructure - 2027 Fall"
+    },
+    {
+      "age": "111d",
+      "applyUrl": "https://lifeattiktok.com/search/7673636206961641781",
+      "category": "Software Engineering",
+      "company": "TikTok",
+      "companyTier": "Tier 1.5",
+      "degreeLevel": "unknown",
+      "id": "67790a1cac72",
+      "jobType": "internship",
+      "location": "San Jose, CA",
+      "salary": "$60/hr",
+      "source": "SpeedyApply USA Internships",
+      "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/README.md",
+      "title": "Software Engineer Intern - Recommendation Performance Efficiency - 2027 Summer"
     },
     {
       "age": "113d",
@@ -86314,6 +85114,21 @@
       "title": "Software Engineer Graduate - Ads Infra - 2027 Start"
     },
     {
+      "age": "113d",
+      "applyUrl": "https://lifeattiktok.com/search/7672976491146004741",
+      "category": "AI/ML",
+      "company": "TikTok",
+      "companyTier": "Tier 1.5",
+      "degreeLevel": "unknown",
+      "id": "9668b014025c",
+      "jobType": "full-time",
+      "location": "San Jose, CA",
+      "salary": "$202k/yr",
+      "source": "SpeedyApply USA New Grad",
+      "sourceUrl": "https://raw.githubusercontent.com/speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md",
+      "title": "AI Software Engineer Graduate - TikTok-PGC-OGC&Creator Strategy - 2027 Start - Graduate - TikTok PGC - 2027 Start"
+    },
+    {
       "age": "114d",
       "applyUrl": "https://lifeattiktok.com/search/7672517471946000645",
       "category": "AI/ML",
@@ -96845,11 +95660,11 @@
     }
   ],
   "sourceCounts": {
-    "Simplify Internships": 1315,
-    "Simplify New Grad": 574,
+    "Simplify Internships": 1265,
+    "Simplify New Grad": 540,
     "SpeedyApply USA Internships": 793,
     "SpeedyApply USA New Grad": 905,
-    "Vansh Internships": 2141,
+    "Vansh Internships": 2142,
     "Vansh New Grad": 831
   }
 }
